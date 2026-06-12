@@ -39,9 +39,13 @@ adb shell pm grant com.eagle.fliptoglyph android.permission.WRITE_SECURE_SETTING
 
 The Nothing OS system framework uses a specific, hardcoded key for this feature. Interestingly, it contains a typo from the original developers: `led_effect_gestures_flip_ebable` (notice the "ebable"). This app targets that exact Global database key to toggle the feature directly.
 
----
 
-**⭐ Star this repository if you find it useful!**
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+**Disclaimer:** This application modifies global system settings. It is provided "as is", without warranty of any kind. The developer is not responsible for any unexpected system behavior.
+---
 
 ## ☕ Donate
 
@@ -59,8 +63,5 @@ This project is free and open-source. If you find this useful and would like to 
 > [!IMPORTANT]
 > Please ensure that the **Network** selection matches the table exactly. Using the wrong network may result in a permanent loss of funds.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-**Disclaimer:** This application modifies global system settings. It is provided "as is", without warranty of any kind. The developer is not responsible for any unexpected system behavior.
+---
+**⭐ Star this repository if you find it useful!**
